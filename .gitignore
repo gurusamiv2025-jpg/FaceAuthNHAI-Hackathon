@@ -1,0 +1,100 @@
+# ─────────────────────────────────────────────────────────────
+# FaceAuthNHAI — React Native (.gitignore)
+# ─────────────────────────────────────────────────────────────
+
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+*.log
+
+# Env files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Xcode / iOS
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+ios/.xcode.env.local
+ios/Pods/
+
+# Android / IntelliJ
+build/
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/captures/
+android/app/release/
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+/ios/Pods/
+
+# Expo (if added later)
+.expo/
+
+# Testing
+/coverage
+.nyc_output
+
+# Temporary
+*.tmp
+*.bak
+*.swp
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# React Native Vector Icons cache
+ios/Fonts/
+
+# Metro cache
+.metro-health-check*
+
+# TypeScript
+*.tsbuildinfo
+
+# Sentry / Crashlytics
+.sentry/
+
+# AWS credentials
+.aws/
+
+# Local model conversion outputs (regenerate via scripts/)
+android/app/src/main/assets/models/*/group1-shard*.bin
+android/app/src/main/assets/models/*/model.json
