@@ -178,7 +178,7 @@ PRs welcome. Please run `npm run lint && npm test` before submitting.
 
 ## License
 
-[MIT](LICENSE) © 2026 NHAI FaceAuth Contributors. See LICENSE for third-party
+[MIT](LICENSE) © 2026. See LICENSE for third-party
 model attributions.
 
 ## Acknowledgements
